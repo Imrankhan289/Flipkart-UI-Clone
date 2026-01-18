@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f0f0;
+}
+
+
+
+.header {
+    width: 100%;
+    background-color: #ffff;
+    display: flex;
+    align-items: center;
+}
+
+.header header {
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+}
+
+nav img {
+    margin-left: 20px;
+}
+
+.search input {
+    width: 560px;
+    height: 6vh;
+    background-color: #f0f0f0;
+    margin: 20px;
+    border-radius: 5px;
+    border-style: none;
+    font-size: 20px;
+    padding: 0px 20px;
+}
+
+.buttons-section {
+    display: flex;
+}
+
+.buttons-section div {
+    display: flex;
+    align-items: center;
+    margin: 0px 30px;
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+
+}
+
+.buttons-section div a {
+    text-decoration: none;
+    color: black;
+    padding-left: 5px;
+    font-size: 15px;
+}
+
+.buttons-section div:hover {
+
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.container {
+    height: 120px;
+    width: 1325px;
+    background-color: #ffff;
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.container div {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+
+.container div:hover {
+    cursor: pointer;
+    transform: scale(1.09);
+}
+
+.box {
+    width: 1325px;
+    height: 300px;
+    background-color: #ffff;
+    margin: 10px auto;
+    /* border: 1px solid black; */
+}
+
+.heading h3 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 30px;
+    letter-spacing: 1px;
+    padding: 15px;
+}
+
+.box-items {
+    display: flex;
+    justify-content: center;
+}
+
+.items {
+    height: 241px;
+    width: 200px;
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.items img {
+    margin: 10px;
+    background: none;
+
+}
+
+.items p {
+    line-height: 1.5;
+}
+
+.items img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.items p:hover {
+    cursor: pointer;
+}
+
+.parent-box {
+    height: 1750px;
+    width: 1325px;
+    background-color: #f0f0f0;
+    margin: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.child-box {
+    background-color: #ffff;
+}
+
+.child-box-header {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 30px;
+    letter-spacing: 1px;
+    margin: 20px;
+}
+
+.child-box-body {
+    height: 490px;
+    width: 400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 7px;
+}
+
+.child-items {
+    border: 1px solid lightgray;
+    border-radius: 3px;
+}
+
+.image {
+    height: 170px;
+    width: 170px;
+    margin: auto;
+}
+
+.image img {
+    height: 160px;
+    width: 160px;
+    margin-top: 10px;
+}
+
+.image:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.p1 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    margin: 10px 0px 0px 10px;
+    cursor: pointer;
+}
+
+.p2 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    margin: 5px 0px 0px 10px;
+    font-weight: 600;
+    color: green;
+    cursor: pointer;
+}
+
+.ads {
+    background-image: url(/assets/ads\ pic.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ads:hover {
+    cursor: pointer;
+}
+
+.ad-2 {
+    background-image: url(/assets/ad\ 2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ad-2:hover {
+    cursor: pointer;
+}
+
+.ad-container {
+    width: 1325px;
+    height: 300px;
+    background-color: #ffff;
+    margin: 15px;
+    background-image: url(/assets/ad-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+}
+
+.parent-ad {
+    height: 482px;
+    width: 1325px;
+    background-color: #f0f0f0;
+    margin: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.child-ads {
+    height: 231px;
+    width: 430px;
+    background-color: #ffff;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.child-ads:hover {
+    cursor: pointer;
+}
+
+.directory {
+    height: 3060px;
+    width: 100%;
+    background-color: #F9F3F3;
+    margin: 30px 0px 0px 0px;
+}
+
+.directory h4 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    font-size: 15px;
+    line-height: 30px;
+    letter-spacing: 1px;
+    padding: 40px 0px 10px 20px;
+    color: #565656;
+}
+
+.directory p {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    font-size: 13px;
+    line-height: 20px;
+    color: #565656;
+    padding-left: 20px;
+}
+
+.directory {
+    cursor: pointer;
+}
+
+.footer-bottom {
+    background-color: #262626;
+}
+
+.bottom-section-1 {
+    /* border: 1px solid #454d5e; */
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    padding: 40px 60px;
+}
+
+.bottom-section-1 ul {
+    list-style: none;
+    font-size: 12px;
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+}
+
+.head li {
+    margin-bottom: 15px;
+    color: #747373;
+}
+
+.bottom-section-1 ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    letter-spacing: 1px;
+}
+
+.bottom-section-1 ul li a:hover {
+    text-decoration: underline;
+}
+
+.mail .head h6 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    color: #747373;
+    letter-spacing: 1px;
+    font-size: 12px;
+    margin-bottom: 15px;
+    font-weight: 100;
+}
+
+.mail {
+    border-left: 1px solid #454d5e;
+    padding-left: 35px;
+}
+
+.mail p {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    color: white;
+    font-size: 12px;
+}
+
+.social h6 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    color: #747373;
+    letter-spacing: 1px;
+    font-size: 12px;
+    margin: 15px 0px;
+    font-weight: 100;
+}
+
+.social-icons img {
+    margin-right: 16px;
+}
+
+.social-icons img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.address h6 {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    color: #747373;
+    letter-spacing: 1px;
+    font-size: 12px;
+    margin-bottom: 15px;
+    font-weight: 100;
+}
+
+.address p {
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+    color: white;
+    font-size: 12px;
+}
+
+.bottom-section-2 {
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-top: 1px solid #454d5e;
+}
+
+.bottom-section-2 div {
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 30px 0px;
+
+}
+
+.bottom-section-2 p {
+    margin-left: 10px;
+    font-size: 12px;
+    line-height: 20px;
+    font-family: "Encode Sans Semi Expanded", sans-serif;
+}
+
+.bottom-section-2 p:hover {
+    cursor: pointer;
+}
